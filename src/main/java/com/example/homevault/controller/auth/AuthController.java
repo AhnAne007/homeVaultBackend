@@ -19,7 +19,7 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequiredArgsConstructor
 @RequestMapping(PathConstants.AUTH)
-@CrossOrigin(origins = "http://localhost:4200")
+//@CrossOrigin(origins = "http://localhost:4200")
 public class AuthController {
     private final AuthenticationManager authenticationManager;
     private final InMemoryUserDetailsManager userDetailsManager;
