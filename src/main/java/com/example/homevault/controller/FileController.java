@@ -1,7 +1,7 @@
 package com.example.homevault.controller;
 
 
-import com.example.homevault.core.utils.PathConstants;
+import com.example.homevault.core.globals.PathConstants;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
